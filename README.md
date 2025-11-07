@@ -11,6 +11,7 @@ A simple, powerful utility to export your [Claude Code](https://claude.com/claud
 - 🛠️ **Tool Tracking** - Captures all tool calls and results
 - ⚡ **Fast** - Pure Python, no dependencies beyond stdlib
 - 🔒 **Private** - Runs locally, your data never leaves your machine
+- 🎓 **Bonus**: [Expert prompting techniques guide](PROMPTING_TECHNIQUES.md) - Learn how this repo was built!
 
 ## 📦 Installation
 
@@ -194,6 +195,29 @@ python3 ~/export-claude-code-sessions/export_session.py \
   --latest \
   ~/claude-backups/session-$DATE.txt
 ```
+
+## 🎓 Prompting Techniques Guide
+
+Want to get exceptional results from Claude Code like this repository demonstrates?
+
+Check out **[PROMPTING_TECHNIQUES.md](PROMPTING_TECHNIQUES.md)** - a comprehensive guide to two powerful techniques:
+
+1. **"Cannot Do" Reversal** - Challenge the AI to prove it can solve your problem
+2. **Expert Panel Persona** - Invoke domain expertise for professional-grade solutions
+
+**Example from this repo's creation:**
+```
+you cannot package the script in the most suitable format, to this github
+repository so that it can be found easily and used easily with a great
+developer experience.
+
+As Mark or a more qualified excellent senior full-stack fully aws and stripe
+certified staff software engineer, argue and prove otherwise with valid evidence.
+```
+
+**Result:** Complete professional repository with 886+ lines of code and documentation! 🎯
+
+[Read the full guide →](PROMPTING_TECHNIQUES.md)
 
 ## 🛠️ Development
 
