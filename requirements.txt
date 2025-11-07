@@ -1,0 +1,12 @@
+# Export Claude Code Sessions - Requirements
+# This tool uses only Python standard library
+# No external dependencies required!
+
+# Minimum Python version: 3.6+
+# Standard library modules used:
+# - json
+# - sys
+# - os
+# - glob
+# - pathlib
+# - datetime
